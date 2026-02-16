@@ -1,0 +1,16 @@
+[project]
+name = "mi-scale-cli"
+version = "0.1.0"
+description = "CLI listener for Xiaomi Mi Smart Scale 2 BLE measurements"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "bleak>=0.22.3",
+]
+
+[project.scripts]
+mi-scale-cli = "mi_scale_cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
